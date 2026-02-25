@@ -1,0 +1,123 @@
+.img_logo img{
+  width: 80px;
+  height:auto;
+}
+body{
+    margin:0;
+    padding: 0;
+    background-color:rgb(246, 244, 244);
+    font-family:'Times New Roman', Times, serif;
+}
+
+
+header{
+    background-color:white;
+    display: flex;
+    padding: 10px 40px;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+}
+.header_logo {
+    display:flex;
+}
+.img_logo img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 2px solid gray;
+}
+.header_logo span{
+      font-weight: bold;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+li a{
+    text-decoration: none;
+    text-transform: uppercase;/*METTRE LE TEXTE EN MAJUSCULE*/
+    font-size: 16px;
+    color: black;
+    font-weight: bold;
+}
+section{
+    padding: 50px 50px;
+}
+h1{
+    text-align: center;
+}
+#home{
+    padding: 100px;
+    text-align: center;
+    background-image: url("image/télécharger\ \(4\).jfif");
+}
+p{
+    line-height: 1.5em;
+}
+.divlien a,.btn{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: floralwhite;
+    background-color: rgb(246, 244, 244);
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+}
+hr{
+    width: 3%;
+    height: 5px;
+    background-color: blueviolet;
+    border-radius:5% ;
+}
+.content p{
+    text-align: justify;
+}
+.content-competence span{
+    font-weight: bold;
+    padding: 15px;
+    background-color: darkgray;
+    gap: 5px;
+    margin: 1%;
+}
+.content-competence{
+    display:flex ;
+    flex-wrap: wrap;
+}
+.content-left img{
+    width: flex;
+    flex-wrap: 500px;
+    height: 300px;
+    border-radius: 15px;
+}
+.form-content{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    display: flex;
+}
+.form-group label{
+    font-weight: bold;
+}
+input,textarea{
+    padding: 10px;
+    border-radius: 5px;
+    background-color: gainsboro;
+    border-color: lightgrey;
+    width: 100%;
+}
+.btn{
+    margin-left: 450px;
+}
+
+
+
+
+
+
+
+
+
+
+
